@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad — Cifra</title>
+<meta name="description" content="Política de Privacidad de Cifra: calculadora funcional con bóveda privada cifrada. Sin servidores, sin cuentas, 100% local.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1a1a2e;
+    --text-secondary: #55556b;
+    --accent: #6c63ff;
+    --border: #e6e6f0;
+    --surface: #f7f7fb;
+    --code-bg: #f0f0f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d0d14;
+      --text: #f0f0f5;
+      --text-secondary: #a8a8bd;
+      --accent: #9d97ff;
+      --border: #26263a;
+      --surface: #16162a;
+      --code-bg: #1a1a2e;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0d0d14;
+    --text: #f0f0f5;
+    --text-secondary: #a8a8bd;
+    --accent: #9d97ff;
+    --border: #26263a;
+    --surface: #16162a;
+    --code-bg: #1a1a2e;
+  }
+  :root[data-theme="light"] {
+    --bg: #ffffff;
+    --text: #1a1a2e;
+    --text-secondary: #55556b;
+    --accent: #6c63ff;
+    --border: #e6e6f0;
+    --surface: #f7f7fb;
+    --code-bg: #f0f0f7;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+
+  header {
+    margin-bottom: 40px;
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 12px;
+    border-radius: 8px;
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--accent);
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+
+  .updated {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin: 0;
+  }
+
+  h2 {
+    font-size: 19px;
+    font-weight: 600;
+    margin: 40px 0 12px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+  }
+
+  h2:first-of-type { border-top: none; padding-top: 0; }
+
+  p { margin: 0 0 14px; }
+
+  .lead {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin-bottom: 8px;
+  }
+
+  .lead p:last-child { margin-bottom: 0; }
+
+  ul { padding-left: 20px; margin: 0 0 14px; }
+  li { margin-bottom: 6px; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 20px;
+    font-size: 14px;
+  }
+
+  caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+
+  th {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-secondary);
+    font-weight: 600;
+  }
+
+  .table-scroll {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+  }
+  .table-scroll table { margin: 0; }
+  .table-scroll th, .table-scroll td { border-bottom: 1px solid var(--border); }
+  .table-scroll tr:last-child td { border-bottom: none; }
+
+  a { color: var(--accent); }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 13px;
+  }
+
+  .contact-placeholder {
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+    border: 1px dashed color-mix(in srgb, var(--accent) 40%, transparent);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 14px;
+    display: inline-block;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">CIFRA</div>
+    <h1>Política de Privacidad</h1>
+    <p class="updated">Última actualización: 15 de julio de 2026</p>
+  </header>
+
+  <div class="lead">
+    <p><strong>Cifra</strong> ("la app", "nosotros") es una aplicación de calculadora funcional con una bóveda privada cifrada oculta. Esta Política de Privacidad explica cómo Cifra maneja la información del usuario.</p>
+  </div>
+
+  <h2>Resumen para quienes tienen prisa</h2>
+  <ul>
+    <li>Cifra <strong>no tiene servidores</strong>. No existe backend, no existe nube propia, no existe cuenta de usuario.</li>
+    <li>Cifra <strong>no recopila, transmite ni comparte ningún dato</strong> con nosotros ni con terceros.</li>
+    <li>Todo el contenido que guardas en tu bóveda (fotos, videos, documentos) se cifra con AES-256-GCM y permanece <strong>exclusivamente en tu dispositivo</strong>.</li>
+    <li>Nunca vemos tu fórmula secreta, tu huella dactilar, ni el contenido de tu bóveda — no tenemos forma técnica de acceder a ellos, ni siquiera si quisiéramos.</li>
+  </ul>
+
+  <h2>1. Qué información maneja Cifra y dónde vive</h2>
+  <p>Cifra procesa la siguiente información, <strong>siempre y únicamente en tu dispositivo</strong>:</p>
+
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr><th>Tipo de dato</th><th>Dónde se guarda</th><th>Cómo se protege</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Fórmula secreta de acceso</td><td>Nunca se guarda en texto plano</td><td>Solo se almacena su hash SHA-256, derivado localmente</td></tr>
+        <tr><td>Clave de cifrado (AES-256)</td><td>Android Keystore (almacenamiento seguro del sistema)</td><td>Nunca sale del hardware seguro del dispositivo</td></tr>
+        <tr><td>Fotos, videos y documentos</td><td>Almacenamiento interno del dispositivo, cifrados individualmente</td><td>AES-256-GCM — cada archivo con su propio vector de inicialización</td></tr>
+        <tr><td>Metadata de archivos (nombre, tamaño, fecha, tipo)</td><td>Base de datos local (SQLite) en el dispositivo</td><td>Nunca contiene datos sensibles del contenido</td></tr>
+        <tr><td>Frase de recuperación (12 palabras)</td><td>Se muestra una sola vez; Cifra no la conserva</td><td>El usuario es responsable de guardarla en un lugar seguro</td></tr>
+        <tr><td>Foto de intento de acceso no autorizado (opcional)</td><td>Cifrada en el almacenamiento interno del dispositivo</td><td>Solo visible dentro de tu propia bóveda desbloqueada</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Ninguno de estos datos sale de tu dispositivo en ningún momento, bajo ninguna circunstancia, en la versión actual de Cifra.</p>
+
+  <h2>2. Permisos que solicita Cifra y por qué</h2>
+
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr><th>Permiso</th><th>Para qué se usa</th><th>Cuándo se solicita</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Cámara</td><td>Capturar una foto de verificación cuando se detectan intentos de acceso fallidos a la bóveda</td><td>Solo cuando activas la función de alertas de intrusos</td></tr>
+        <tr><td>Galería / Fotos y videos</td><td>Importar tus propias fotos y videos a la bóveda privada</td><td>Solo cuando presionas "Importar"</td></tr>
+        <tr><td>Almacenamiento de archivos</td><td>Importar documentos y exportar archivos de vuelta a tu galería</td><td>Solo al usar importar o exportar</td></tr>
+        <tr><td>Autenticación biométrica</td><td>Desbloquear tu bóveda de forma segura además de la fórmula</td><td>Al configurar el bloqueo biométrico</td></tr>
+        <tr><td>Notificaciones</td><td>Avisarte de un intento de acceso no autorizado</td><td>Solo si activas la alerta de intrusos</td></tr>
+        <tr><td>Vibración</td><td>Retroalimentación táctil en los botones de la calculadora</td><td>Automático, no requiere datos personales</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Cifra nunca solicita acceso a contactos, mensajes, llamadas, ubicación ni micrófono.</p>
+
+  <h2>3. Qué NO hace Cifra</h2>
+  <ul>
+    <li>No creamos cuentas de usuario ni pedimos correo, teléfono ni ningún dato de identificación.</li>
+    <li>No usamos analíticas de terceros, SDKs de publicidad, ni rastreadores.</li>
+    <li>No transmitimos absolutamente ningún dato a servidores — Cifra funciona 100% sin conexión a internet.</li>
+    <li>No compartimos, vendemos ni cedemos información a terceros, porque no recopilamos ninguna.</li>
+    <li>No tenemos acceso remoto a tu dispositivo ni a tu bóveda bajo ninguna circunstancia.</li>
+  </ul>
+
+  <h2>4. Copia de seguridad (backup)</h2>
+  <p>Si usas la función de backup manual, Cifra genera un archivo cifrado (<code>.cifra</code>) que <strong>tú controlas por completo</strong>: decides dónde guardarlo. Cifra no sube este archivo a ningún servidor nuestro — nosotros no operamos ningún servidor. El archivo está protegido con una frase de recuperación que solo tú conoces; sin ella, el contenido es irrecuperable incluso para nosotros.</p>
+
+  <h2>5. Bóveda señuelo</h2>
+  <p>Si activas la función de bóveda señuelo, esta opera de forma completamente aislada de tu bóveda principal: usa su propia clave de cifrado y no comparte archivos, metadata ni espacio de almacenamiento con la bóveda principal. Ningún dato de una bóveda es visible ni accesible desde la otra.</p>
+
+  <h2>6. Menores de edad</h2>
+  <p>Cifra no está dirigida a menores de 13 años y no recopilamos intencionalmente información de menores, dado que no recopilamos información de ningún usuario.</p>
+
+  <h2>7. Cambios a esta política</h2>
+  <p>Si actualizamos esta Política de Privacidad, publicaremos la nueva versión en esta misma página con la fecha de actualización correspondiente. El uso continuado de Cifra después de un cambio implica la aceptación de la política actualizada.</p>
+
+  <h2>8. Contacto</h2>
+  <p>Si tienes preguntas sobre esta Política de Privacidad, puedes contactarnos en:<br>
+  <a href="mailto:software.app.create@gmail.com">software.app.create@gmail.com</a></p>
+
+  <footer>
+    Cifra es desarrollada de forma independiente por Aaron, bajo el ecosistema Nara Health Ecosystem.
+    Esta app fue diseñada desde su arquitectura para no depender de ningún servidor ni recolectar datos —
+    la privacidad no es una característica añadida, es el principio fundacional del producto.
+  </footer>
+
+</div>
+</body>
+</html>
